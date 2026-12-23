@@ -1,0 +1,4 @@
+# All required dependencies are standard ROS 2 Jazzy packages (package.xml):
+#   rclpy, geometry_msgs, launch, launch_ros, ament_index_python
+# Optional (only if using input_backend:=evdev for true multi-key hold):
+#   python3-evdev (apt package)
